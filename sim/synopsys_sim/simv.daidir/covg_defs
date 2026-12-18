@@ -1,0 +1,177 @@
+global coverage_group 0 apb_slave_pkg::apb_slave_coverage::apb_slave_covergroup __coverage_apb_slave_coverage.apb_slave_covergroup unused_apb_slave_coverage_apb_slave_covergroup_loop_label apb_slave_pkg 0 1 0 0 0  ( 0 
+)
+ 1 1
+ 172 /fetools/work_area/frontend/Batch_10/rakshith_shetty/DV_PROJECTS/PROTOCOL/AHB_LITE_TO_APB_BRIDGE_VERIFICATION/sim/synopsys_sim/../../src/hvl_top/slave/apb_slave_coverage.sv
+ 10 0 0 0 1 0 0 0 0  1
+0
+0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 141 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_11
+0
+0
+0
+64
+0
+ 0
+
+6
+0
+2
+0
+ 9 PWRITE_CP 13 0 0 0 0 0 138 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn 138 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 7 1 1 25 apb_global_pkg::tx_type_e 1 0 0 1 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_2
+ 0
+ 1 1 1 1 0 1 1 16 TRANSACTION_TYPE 15 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 2 1 1 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_0 0 0 0 0 0 0 0
+ 1 1 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_1 0 0 0 0 0 0 0
+ 0
+
+ 8 PSELX_CP 18 0 0 0 0 0 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_3 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_3 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 2 1 0 0 1 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_4
+ 0
+ 1 1 1 1 0 1 1 12 NO_OF_SLAVES 20 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_1 0 0 0 0 0 0 0
+ 0
+
+ 8 PADDR_CP 23 0 0 0 0 0 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_5 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_5 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 2 32 0 0 1 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_9
+ 0
+ 1 1 1 1 0 1 1 4 addr 25 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 3 1 1 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_6 0 0 0 0 0 0 0
+ 1 1 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_7 0 0 0 0 0 0 0
+ 1 1 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_8 0 0 0 0 0 0 0
+ 0
+
+ 9 PWDATA_CP 28 0 0 0 0 0 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_a 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_a 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 2 32 0 0 1 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_c
+ 0
+ 1 1 1 1 0 1 1 9 WDATA_BIT 30 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_6 0 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_b 0 0 0 0 0
+ 0
+
+ 9 PRDATA_CP 33 0 0 0 0 0 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_d 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_d 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 2 32 0 0 1 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_e
+ 0
+ 1 1 1 1 0 1 1 9 RDATA_BIT 35 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 1 1 1 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_6 0 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_b 0 0 0 0 0
+ 0
+
+ 10 PSLVERR_CP 38 0 0 0 0 0 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_f 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_f 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 0 7 1 1 29 apb_global_pkg::slave_error_e 1 0 0 1 0 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 141 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_10
+ 0
+ 1 1 1 1 0 1 1 11 SLAVE_ERROR 40 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 -1 0 0 -1 0 0 2 1 1 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_0 0 0 0 0 0 0 0
+ 1 1 140 apb_slave_pkg_apb_slave_coverage_11_0::apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_pkg_apb_slave_coverage_11_0_apb_slave_covergroup_fn_1 0 0 0 0 0 0 0
+ 0
+
+ 15 PADDR_X_PWDATA_ 0 43 0 0 0 0 0 2 2 3 -1 0 0 0
+ 0
+ 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 15 PADDR_X_PRDATA_ 0 44 0 0 0 0 0 2 2 4 -1 0 0 0
+ 0
+ 0
+ 0
+ 0 0
+ 0 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+ 0
+end_coverage_group

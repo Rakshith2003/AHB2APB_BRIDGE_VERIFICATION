@@ -1,0 +1,106 @@
+`ifndef APB_SLAVE_TX_INCLUDED_
+`define APB_SLAVE_TX_INCLUDED_
+
+// APB slave transaction
+class apb_slave_tx extends uvm_sequence_item;
+  `uvm_object_utils(apb_slave_tx)
+
+  bit psel;
+
+   bit [ADDRESS_WIDTH-1:0]paddr;
+
+  tx_type_e pwrite;
+
+  bit [DATA_WIDTH-1:0]pwdata;
+
+  bit [(DATA_WIDTH/8)-1:0]pstrb;
+
+  rand slave_error_e pslverr;
+
+  bit pready;
+
+  rand bit [DATA_WIDTH-1:0]prdata;
+
+  rand protection_type_e pprot;
+
+  rand bit [5:0]no_of_wait_states;
+
+  rand bit choose_packet_data;
+
+  transfer_size_e transfer_size;
+
+  constraint wait_states_c1 {soft no_of_wait_states inside {[0:3]};}
+
+  constraint pslverr_c2 {soft pslverr == NO_ERROR;}
+
+  constraint choose_data_packet_c3 {soft choose_packet_data==1;}
+
+  extern function new(string name = "apb_slave_tx");
+  extern function void do_copy(uvm_object rhs);
+  extern function bit do_compare(uvm_object rhs, uvm_comparer comparer);
+  extern function void do_print(uvm_printer printer);
+
+endclass : apb_slave_tx
+
+function apb_slave_tx::new(string name = "apb_slave_tx");
+  super.new(name);
+endfunction : new
+
+function void apb_slave_tx::do_copy (uvm_object rhs);
+  apb_slave_tx apb_slave_tx_copy_obj;
+
+  if(!$cast(apb_slave_tx_copy_obj,rhs)) begin
+    `uvm_fatal("do_copy","cast of the rhs object failed")
+  end
+  super.do_copy(rhs);
+
+  paddr   = apb_slave_tx_copy_obj.paddr;
+  psel    = apb_slave_tx_copy_obj.psel;
+  pwrite  = apb_slave_tx_copy_obj.pwrite;
+  pwdata  = apb_slave_tx_copy_obj.pwdata;
+  pstrb   = apb_slave_tx_copy_obj.pstrb;
+  pready  = apb_slave_tx_copy_obj.pready;
+  prdata  = apb_slave_tx_copy_obj.prdata;
+  pslverr = apb_slave_tx_copy_obj.pslverr;
+  pprot   = apb_slave_tx_copy_obj.pprot;
+
+endfunction:do_copy
+
+function bit apb_slave_tx::do_compare (uvm_object rhs, uvm_comparer comparer);
+  apb_slave_tx apb_slave_tx_compare_obj;
+
+  if(!$cast(apb_slave_tx_compare_obj,rhs)) begin
+    `uvm_fatal("FATAL_APB_SLAVE_TX_DO_COMPARE_FAILED","cast of the rhs object failed")
+  return 0;
+  end
+
+  return super.do_compare(apb_slave_tx_compare_obj, comparer) &&
+  paddr   == apb_slave_tx_compare_obj.paddr &&
+  psel    == apb_slave_tx_compare_obj.psel &&
+  pwrite  == apb_slave_tx_compare_obj.pwrite &&
+  pwdata  == apb_slave_tx_compare_obj.pwdata &&
+  pstrb   == apb_slave_tx_compare_obj.pstrb &&
+  pready  == apb_slave_tx_compare_obj.pready &&
+  prdata  == apb_slave_tx_compare_obj.prdata &&
+  pslverr == apb_slave_tx_compare_obj.pslverr &&
+  pprot   == apb_slave_tx_compare_obj.pprot;
+
+endfunction : do_compare
+
+function void apb_slave_tx::do_print(uvm_printer printer);
+
+  printer.print_field("psel",psel,1,UVM_DEC);
+  printer.print_field("paddr",paddr,$bits(paddr),UVM_HEX);
+  printer.print_string("pwrite",pwrite.name());
+  printer.print_field("pwdata",pwdata,$bits(pwdata),UVM_HEX);
+  printer.print_field("pstrb",pstrb,$bits(pstrb),UVM_BIN);
+  printer.print_field("pready",pready,1,UVM_DEC);
+  printer.print_field("prdata",prdata,$bits(prdata),UVM_HEX);
+  printer.print_string("pslverr",pslverr.name());
+  printer.print_string("pprot",pprot.name());
+  printer.print_field ("no_of_wait_states",no_of_wait_states,$bits(no_of_wait_states),UVM_DEC);
+  printer.print_field ("choose_packet_data",choose_packet_data,$bits(choose_packet_data),UVM_DEC);
+
+endfunction : do_print
+
+`endif
