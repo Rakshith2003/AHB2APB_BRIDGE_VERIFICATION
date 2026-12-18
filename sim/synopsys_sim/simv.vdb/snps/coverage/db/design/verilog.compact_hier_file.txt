@@ -1,7 +1,0 @@
-\$unit::../../rtl_design/AHB_CAPTURE.v::../../rtl_design/APB_FSM.v...@1379212363 00
-uvm_custom_install_recording4070
-uvm_custom_install_verdi_recording4070
-RESPONSE_ERROR_MAPPER4070
-TIMEOUT_MONITOR4070
-hdl_top4070
-hvl_top4070

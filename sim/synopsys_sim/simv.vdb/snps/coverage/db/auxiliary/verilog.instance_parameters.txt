@@ -1,8 +1,0 @@
-hdl_top.ahb2apb_bridge_dut.u_apb_fsm.ACCESS_ST2
-hdl_top.ahb2apb_bridge_dut.u_apb_fsm.IDLE0
-hdl_top.ahb2apb_bridge_dut.u_apb_fsm.SETUP1
-hdl_top.ahb2apb_bridge_dut.u_ahb_capture.S_ERR13
-hdl_top.ahb2apb_bridge_dut.u_ahb_capture.S_ERR24
-hdl_top.ahb2apb_bridge_dut.u_ahb_capture.S_IDLE0
-hdl_top.ahb2apb_bridge_dut.u_ahb_capture.S_WAIT2
-hdl_top.ahb2apb_bridge_dut.u_ahb_capture.S_WDATA1
